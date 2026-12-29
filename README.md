@@ -4,6 +4,14 @@
 
 [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
+> A curated list of astrobiology research organizations, datasets, missions, tools, educational resources, and scientific literature exploring the origin, evolution, distribution, and future of life in the universe.
+
+Astrobiology is an interdisciplinary field that combines astronomy, biology, chemistry, geology, planetary science, and environmental science to study the conditions for life beyond Earth. It seeks to understand how life emerges, survives in extreme environments, and may exist elsewhere in the cosmos.
+
+This list is intended for researchers, students, educators, citizen scientists, space enthusiasts, and anyone interested in the scientific search for life beyond Earth.
+
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+
 ## Table of Contents
 
 - [Research Organizations](#research-organizations)
@@ -18,14 +26,6 @@
 - [Related Awesome Lists](#related-awesome-lists)
 - [Contribute](#contribute)
 - [License](#license)
-
-> A curated list of astrobiology research organizations, datasets, missions, tools, educational resources, and scientific literature exploring the origin, evolution, distribution, and future of life in the universe.
-
-Astrobiology is an interdisciplinary field that combines astronomy, biology, chemistry, geology, planetary science, and environmental science to study the conditions for life beyond Earth. It seeks to understand how life emerges, survives in extreme environments, and may exist elsewhere in the cosmos.
-
-This list is intended for researchers, students, educators, citizen scientists, space enthusiasts, and anyone interested in the scientific search for life beyond Earth.
-
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
 ## Research Organizations
 
