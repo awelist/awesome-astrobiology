@@ -2,7 +2,7 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
 > A curated list of astrobiology research organizations, datasets, missions, tools, educational resources, and scientific literature exploring the origin, evolution, distribution, and future of life in the universe.
 
@@ -10,7 +10,7 @@ Astrobiology is an interdisciplinary field that combines astronomy, biology, che
 
 This list is intended for researchers, students, educators, citizen scientists, space enthusiasts, and anyone interested in the scientific search for life beyond Earth.
 
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 ## Table of Contents
 
@@ -46,7 +46,6 @@ Past, current, and planned missions relevant to astrobiology.
 - [Mars 2020 (Perseverance)](https://mars.nasa.gov/mars2020/) — Mars exploration and sample caching mission.
 - [Europa Clipper](https://europa.nasa.gov/) — Mission to investigate Jupiter's potentially habitable moon Europa.
 - [Dragonfly](https://dragonfly.jhuapl.edu/) — Planned mission to Saturn's moon Titan.
-- [ExoMars](https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Exploration/ExoMars) — European mission focused on Mars exploration and biosignatures.
 - [JUICE](https://www.esa.int/Science_Exploration/Space_Science/Juice) — Mission exploring Jupiter's icy moons.
 
 ## Observatories & Telescopes
@@ -86,8 +85,6 @@ Resources supporting the study of planetary environments and habitability.
 
 Resources focused on life in extreme environments and analog studies.
 
-- [Deep Carbon Observatory Archive](https://deepcarbon.net/) — Research into subsurface life and carbon systems.
-- [Extreme Microbiome Project](https://extreme-microbiome-project.org/) — Research on microorganisms in extreme environments.
 - [Earth Microbiome Project](https://earthmicrobiome.org/) — Global microbial ecosystem research initiative.
 - [NASA Astrobiology Extremophiles Resources](https://astrobiology.nasa.gov/education/alp/) — Educational resources on extremophile biology.
 - [International Society for Extremophiles](https://extremophiles.org/) — Community supporting extremophile research.
@@ -128,16 +125,16 @@ Communities and organizations promoting astrobiology and space science.
 
 ## Related Awesome Lists
 
-- [Awesome Astronomy](https://github.com/brandonhimpfen/awesome-astronomy) — Resources, datasets, software, and educational materials for astronomy.
-- [Awesome Physics](https://github.com/brandonhimpfen/awesome-physics) — Resources for physics research and education.
-- [Awesome Biology](https://github.com/brandonhimpfen/awesome-biology) — Resources, tools, datasets, and educational materials for biology.
-- [Awesome Computational Biology](https://github.com/brandonhimpfen/awesome-computational-biology) — Tools, libraries, datasets, and platforms for computational biology.
-- [Awesome Bioinformatics](https://github.com/brandonhimpfen/awesome-bioinformatics) — Tools and datasets for biological and genomic analysis.
-- [Awesome Open Science](https://github.com/brandonhimpfen/awesome-open-science) — Platforms, tools, resources, and communities supporting open science.
-- [Awesome Aerospace Engineering](https://github.com/brandonhimpfen/awesome-aerospace-engineering) — Tools, frameworks, and educational resources for aerospace engineering.
-- [Awesome Space Exploration](https://github.com/brandonhimpfen/awesome-space-exploration) — Missions, technologies, organizations, and resources related to space exploration.
-- [Awesome Neuroscience](https://github.com/brandonhimpfen/awesome-neuroscience) — Tools, frameworks, datasets, and educational resources for neuroscience.
-- [Awesome Chemistry](https://github.com/brandonhimpfen/awesome-chemistry) — Resources for chemistry and materials science.
+- [Awesome Astronomy](https://github.com/awelist/awesome-astronomy) — Resources, datasets, software, and educational materials for astronomy.
+- [Awesome Physics](https://github.com/awelist/awesome-physics) — Resources for physics research and education.
+- [Awesome Biology](https://github.com/awelist/awesome-biology) — Resources, tools, datasets, and educational materials for biology.
+- [Awesome Computational Biology](https://github.com/awelist/awesome-computational-biology) — Tools, libraries, datasets, and platforms for computational biology.
+- [Awesome Bioinformatics](https://github.com/awelist/awesome-bioinformatics) — Tools and datasets for biological and genomic analysis.
+- [Awesome Open Science](https://github.com/awelist/awesome-open-science) — Platforms, tools, resources, and communities supporting open science.
+- [Awesome Aerospace Engineering](https://github.com/awelist/awesome-aerospace-engineering) — Tools, frameworks, and educational resources for aerospace engineering.
+- [Awesome Space Exploration](https://github.com/awelist/awesome-space-exploration) — Missions, technologies, organizations, and resources related to space exploration.
+- [Awesome Neuroscience](https://github.com/awelist/awesome-neuroscience) — Tools, frameworks, datasets, and educational resources for neuroscience.
+- [Awesome Chemistry](https://github.com/awelist/awesome-chemistry) — Resources for chemistry and materials science.
 
 ## Contribute
 
